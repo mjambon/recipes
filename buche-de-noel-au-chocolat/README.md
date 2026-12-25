@@ -14,11 +14,13 @@ Biscuit roulé
 * 100 g de farine
 * 1 pincée de sel
 
-1. Préchauffer le four à 210 °C (th. 7).
-2. Séparer les blancs des jaunes. Fouetter les jaunes avec le sucre et le
-   sucre vanillé jusqu'à ce que le mélange blanchisse.
-3. Ajouter la farine, puis incorporer délicatement les blancs montés en
-   neige ferme avec le sel.
+Préchauffer le four à 210 °C (410 °F, th. 7).
+
+1. Séparer les blancs des jaunes. Avec les fouets propres, monter les
+   blancs en neige ferme avec le sel.
+2. Sans laver les fouets, battre les jaunes avec le sucre et le sucre vanillé
+   jusqu'à ce que le mélange blanchisse.
+3. Ajouter la farine, puis incorporer délicatement les blancs en neige.
 4. Étaler la pâte sur une plaque recouverte de papier sulfurisé et cuire
    10 min.
 5. Retourner le biscuit encore chaud sur un torchon humide. Retirer le
@@ -32,12 +34,14 @@ Mousse au chocolat
 * 4 œufs
 * 2 sachets de sucre vanillé
 
-1. Faire fondre le chocolat au bain-marie. Hors du feu, incorporer la
+1. Séparer les blancs des jaunes. Avec les fouets propres, monter les
+   blancs en neige ferme.
+2. Faire fondre le chocolat au bain-marie. Hors du feu, incorporer la
    crème et laisser tiédir.
-2. Séparer les blancs des jaunes. Fouetter les jaunes avec le sucre
-   vanillé, puis y incorporer le mélange chocolat-crème.
-3. Monter les blancs en neige ferme et les incorporer délicatement au
-   mélange. Réfrigérer la mousse pendant 4 h.
+3. Sans laver les fouets, battre les jaunes avec le sucre vanillé, puis
+   y incorporer le mélange chocolat-crème.
+4. Incorporer délicatement les blancs en neige au mélange. Réfrigérer
+   la mousse pendant 4 h.
 
 Montage
 -------
